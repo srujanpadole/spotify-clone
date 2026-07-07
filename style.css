@@ -44,8 +44,9 @@ img{
 }
 
 .main{
+    position: fixed;
     background-color: black;
-    height: 566px;
+    height: 859px;
     margin-top: 44px;
     border-radius: 10px;
     background-image: url("images/spotify-cover.jpg");
@@ -60,6 +61,7 @@ img{
     display: flex;
     gap: 10px;
     justify-content: center;
+    margin-left: -609px;
 }
 
 
